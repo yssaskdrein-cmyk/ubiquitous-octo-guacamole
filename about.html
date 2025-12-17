@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESSPECTO COFFEE | About</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-label="Esspecto Coffee Logo">
+          <defs>
+            <linearGradient id="g" x1="10" y1="10" x2="56" y2="56">
+              <stop offset="0" stop-color="#ff8a2a"/>
+              <stop offset="1" stop-color="#ffb057"/>
+            </linearGradient>
+          </defs>
+          <rect x="6" y="6" width="52" height="52" rx="26" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.14)"/>
+          <path d="M22 30h18c2 0 4 2 4 4v1c0 2-2 4-4 4h-2" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M24 30v9c0 4 3 7 7 7h6c4 0 7-3 7-7v-9" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M28 22c-2 2-2 4 0 6M35 21c-2 2-2 4 0 6M42 22c-2 2-2 4 0 6" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M24 50c3-2 6-2 9 0M40 50c3-2 6-2 9 0" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="title">
+          <strong>ESSPECTO COFFEE</strong>
+          <small>About • Story • Value</small>
+        </div>
+      </a>
+
+      <nav class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="merchandise.html">Merchandise</a>
+        <a href="lampiran.html">Lampiran</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <div class="card pad col-8">
+        <span class="badge">✨ Filosofi Nama</span>
+        <h1 class="h1" style="font-size:34px;">Tentang ESSPECTO</h1>
+        <p class="p">
+          ESSPECTO dipilih sebagai nama usaha yang membawa makna harapan, pengalaman, dan kualitas.
+          Identitas visualnya menonjolkan cangkir kopi beruap dan biji kopi sebagai simbol “fresh, hangat, dan fokus pada kualitas bahan”.
+        </p>
+
+        <hr class="sep"/>
+
+        <div class="grid">
+          <div class="kpi col-6">
+            <b>Visi</b>
+            <small>Menjadi café pilihan dengan rasa konsisten dan pelayanan yang ramah.</small>
+          </div>
+          <div class="kpi col-6">
+            <b>Misi</b>
+            <small>Menghadirkan kopi berkualitas, nyaman untuk semua aktivitas, dan identitas brand yang kuat.</small>
+          </div>
+          <div class="kpi col-12">
+            <b>Nilai Utama</b>
+            <small>Kualitas biji • Proses rapi • Suasana hangat • Tampilan modern.</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="card pad col-4">
+        <div class="section-title">
+          <h2>Brand Kit</h2>
+          <p>Konsisten di semua halaman</p>
+        </div>
+
+        <div class="grid" style="margin-top:10px;">
+          <div class="kpi col-12">
+            <b>Warna</b>
+            <small>Dark Coffee (#1a0f0a) • Orange (#ff8a2a) • White (#f6f0ea)</small>
+          </div>
+          <div class="kpi col-12">
+            <b>Tipografi</b>
+            <small>Sans-serif modern (system UI) agar bersih & mudah dibaca.</small>
+          </div>
+          <div class="kpi col-12">
+            <b>Ikon</b>
+            <small>Cangkir beruap + biji kopi sebagai identitas utama.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© <span id="y"></span> ESSPECTO COFFEE</div>
+      <div>About page — siap untuk presentasi</div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

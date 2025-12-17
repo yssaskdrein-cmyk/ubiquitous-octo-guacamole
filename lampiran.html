@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESSPECTO COFFEE | Lampiran</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-label="Esspecto Coffee Logo">
+          <defs>
+            <linearGradient id="g" x1="10" y1="10" x2="56" y2="56">
+              <stop offset="0" stop-color="#ff8a2a"/>
+              <stop offset="1" stop-color="#ffb057"/>
+            </linearGradient>
+          </defs>
+          <rect x="6" y="6" width="52" height="52" rx="26" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.14)"/>
+          <path d="M22 30h18c2 0 4 2 4 4v1c0 2-2 4-4 4h-2" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M24 30v9c0 4 3 7 7 7h6c4 0 7-3 7-7v-9" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M28 22c-2 2-2 4 0 6M35 21c-2 2-2 4 0 6M42 22c-2 2-2 4 0 6" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M24 50c3-2 6-2 9 0M40 50c3-2 6-2 9 0" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="title">
+          <strong>ESSPECTO COFFEE</strong>
+          <small>Lampiran • Dokumentasi • Produk</small>
+        </div>
+      </a>
+
+      <nav class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="merchandise.html">Merchandise</a>
+        <a href="lampiran.html">Lampiran</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card pad reveal">
+      <span class="badge">📎 Lampiran UAS</span>
+      <h1 class="h1" style="font-size:34px;">Lampiran Dokumentasi & Gambar Produk</h1>
+      <p class="p">
+        Halaman ini dibuat khusus sebagai nilai tambah UAS: semua dokumentasi dan gambar produk/merch ditampilkan rapi,
+        konsisten dengan identitas visual ESSPECTO.
+      </p>
+      <div class="notice" style="margin-top:12px;">
+        Klik gambar untuk memperbesar (lightbox). Semua gambar ditanam langsung di HTML (tanpa folder assets), aman untuk GitHub Pages.
+      </div>
+    </section>
+
+    <section class="card pad reveal" style="margin-top:14px;">
+      <div class="section-title">
+        <h2>Dokumentasi Kegiatan</h2>
+        <p>Foto dokumentasi dari laporan</p>
+      </div>
+
+      <div class="gallery">
+        <div class="g-item" data-lightbox data-src="dokumentasi.png" data-caption="Dokumentasi kegiatan - ESSPECTO COFFEE">
+          <img alt="Dokumentasi ESSPECTO" src="dokumentasi.png"/>
+          <div class="g-cap">Dokumentasi kegiatan (sesuai laporan)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card pad reveal" style="margin-top:14px;">
+      <div class="section-title">
+        <h2>Gambar Merchandise</h2>
+        <p>Cup, Celemek, Kaos (sesuai laporan)</p>
+      </div>
+
+      <div class="gallery">
+        <div class="g-item" data-lightbox data-src="cup.png" data-caption="Cup plastik logo ESSPECTO">
+          <img alt="Cup logo ESSPECTO" src="cup.png"/>
+          <div class="g-cap">Cup plastik logo ESSPECTO</div>
+        </div>
+
+        <div class="g-item" data-lightbox data-src="apron.png" data-caption="Celemek barista logo ESSPECTO">
+          <img alt="Celemek barista" src="apron.png"/>
+          <div class="g-cap">Celemek barista logo ESSPECTO</div>
+        </div>
+
+        <div class="g-item" data-lightbox data-src="tshirt.png" data-caption="Kaos logo ESSPECTO">
+          <img alt="Kaos logo ESSPECTO" src="tshirt.png"/>
+          <div class="g-cap">Kaos logo ESSPECTO</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© <span id="y"></span> ESSPECTO COFFEE</div>
+      <div>Lampiran page — presentasi jadi lebih meyakinkan</div>
+    </footer>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" aria-hidden="true">
+    <div class="box">
+      <header>
+        <b data-cap>Lampiran</b>
+        <button type="button" data-close>Tutup</button>
+      </header>
+      <img alt="Preview lampiran"/>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

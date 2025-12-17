@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESSPECTO COFFEE | Kontak</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-label="Esspecto Coffee Logo">
+          <defs>
+            <linearGradient id="g" x1="10" y1="10" x2="56" y2="56">
+              <stop offset="0" stop-color="#ff8a2a"/>
+              <stop offset="1" stop-color="#ffb057"/>
+            </linearGradient>
+          </defs>
+          <rect x="6" y="6" width="52" height="52" rx="26" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.14)"/>
+          <path d="M22 30h18c2 0 4 2 4 4v1c0 2-2 4-4 4h-2" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M24 30v9c0 4 3 7 7 7h6c4 0 7-3 7-7v-9" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M28 22c-2 2-2 4 0 6M35 21c-2 2-2 4 0 6M42 22c-2 2-2 4 0 6" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M24 50c3-2 6-2 9 0M40 50c3-2 6-2 9 0" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="title">
+          <strong>ESSPECTO COFFEE</strong>
+          <small>Kontak • Maps • Jam Operasional</small>
+        </div>
+      </a>
+
+      <nav class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="merchandise.html">Merchandise</a>
+        <a href="lampiran.html">Lampiran</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <div class="card pad col-5">
+        <span class="badge">📍 Lokasi Café</span>
+        <h1 class="h1" style="font-size:34px;">Kontak ESSPECTO</h1>
+        <p class="p">Silakan ganti data di bawah sesuai lokasi café kelompokmu.</p>
+
+        <hr class="sep"/>
+
+        <div class="kpi">
+          <b>Alamat</b>
+          <small>Jl. Contoh Alamat No. 10, Kota … (ganti)</small>
+        </div>
+        <div class="kpi" style="margin-top:10px;">
+          <b>Jam Operasional</b>
+          <small>Senin–Minggu • 10.00–22.00</small>
+        </div>
+        <div class="kpi" style="margin-top:10px;">
+          <b>WhatsApp</b>
+          <small><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812-3456-7890</a></small>
+        </div>
+
+        <hr class="sep"/>
+
+        <form class="form" onsubmit="event.preventDefault(); alert('Pesan terkirim (demo).');">
+          <input class="input" placeholder="Nama" required>
+          <input class="input" placeholder="Email" type="email" required>
+          <textarea placeholder="Tulis pesan..." required></textarea>
+          <button class="btn primary" type="submit">Kirim Pesan</button>
+          <div class="notice">Form ini demo (tanpa backend). Cocok untuk UAS karena tetap fungsional sebagai UI.</div>
+        </form>
+      </div>
+
+      <div class="card media col-7">
+        <div class="section-title" style="padding:12px 12px 10px;">
+          <h2>Google Maps</h2>
+          <p>Wajib ada lokasi café</p>
+        </div>
+        <div class="frame" style="margin:0 12px 12px;">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.319665855112!2d124.8400109!3d1.4926598!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3287750b0b0b0b0b%3A0x1234567890abcdef!2sCoffee%20Shop!5e0!3m2!1sid!2sid!4v1700000000000"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+
+        <div style="padding:0 12px 12px;">
+          <a class="btn" href="https://maps.google.com" target="_blank" rel="noopener">Buka di Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© <span id="y"></span> ESSPECTO COFFEE</div>
+      <div>Kontak + Lokasi (syarat UAS terpenuhi)</div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

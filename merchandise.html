@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESSPECTO COFFEE | Merchandise</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-label="Esspecto Coffee Logo">
+          <defs>
+            <linearGradient id="g" x1="10" y1="10" x2="56" y2="56">
+              <stop offset="0" stop-color="#ff8a2a"/>
+              <stop offset="1" stop-color="#ffb057"/>
+            </linearGradient>
+          </defs>
+          <rect x="6" y="6" width="52" height="52" rx="26" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.14)"/>
+          <path d="M22 30h18c2 0 4 2 4 4v1c0 2-2 4-4 4h-2" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M24 30v9c0 4 3 7 7 7h6c4 0 7-3 7-7v-9" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M28 22c-2 2-2 4 0 6M35 21c-2 2-2 4 0 6M42 22c-2 2-2 4 0 6" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M24 50c3-2 6-2 9 0M40 50c3-2 6-2 9 0" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="title">
+          <strong>ESSPECTO COFFEE</strong>
+          <small>Merch • Limited • Brand</small>
+        </div>
+      </a>
+
+      <nav class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="merchandise.html">Merchandise</a>
+        <a href="lampiran.html">Lampiran</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card pad reveal">
+      <span class="badge">🧡 Merchandise ESSPECTO</span>
+      <h1 class="h1" style="font-size:34px;">Merch yang “matching” dengan brand</h1>
+      <p class="p">Contoh item: cup, celemek barista, kaos. (Silakan ganti harga & deskripsi sesuai produk kelompok.)</p>
+    </section>
+
+    <section class="grid">
+      <div class="card product col-4">
+        <span class="tag">Cup</span>
+        <h3>Cup Plastik Logo</h3>
+        <p>Identitas kuat, cocok untuk take away.</p>
+        <div class="price"><span>Bundle 10</span><b>Rp 25.000</b></div>
+      </div>
+
+      <div class="card product col-4">
+        <span class="tag">Apron</span>
+        <h3>Celemek Barista</h3>
+        <p>Tampilan profesional, nuansa café modern.</p>
+        <div class="price"><span>All size</span><b>Rp 45.000</b></div>
+      </div>
+
+      <div class="card product col-4">
+        <span class="tag">T-Shirt</span>
+        <h3>Kaos ESSPECTO</h3>
+        <p>Brand wearable, simple tapi elegan.</p>
+        <div class="price"><span>S–XL</span><b>Rp 60.000</b></div>
+      </div>
+
+      <div class="card pad col-12">
+        <div class="section-title">
+          <h2>Dokumentasi Merch (Opsional)</h2>
+          <p>Tanpa assets — pakai URL gambar</p>
+        </div>
+        <div class="grid" style="margin-top:12px;">
+          <div class="card pad col-6">
+            <b>Contoh Cup</b>
+            <p class="p">Ganti dengan hasil mockup kelompok.</p>
+            <div class="card" style="margin-top:10px; border-radius:14px; overflow:hidden;">
+              <img alt="Cup" style="width:100%; display:block;"
+                src="cup.png">
+            </div>
+          </div>
+          <div class="card pad col-6">
+            <b>Contoh Apron</b>
+            <p class="p">Ganti dengan hasil mockup kelompok.</p>
+            <div class="card" style="margin-top:10px; border-radius:14px; overflow:hidden;">
+              <img alt="Apron" style="width:100%; display:block;"
+                src="apron.png">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card pad reveal" style="margin-top:14px;">
+      <div class="section-title">
+        <h2>Preview Merchandise (Sesuai Laporan)</h2>
+        <p>Klik untuk memperbesar</p>
+      </div>
+
+      <div class="gallery">
+        <div class="g-item" data-lightbox data-src="cup.png" data-caption="Cup plastik logo ESSPECTO">
+          <img alt="Cup logo ESSPECTO" src="cup.png"/>
+          <div class="g-cap">Cup plastik logo ESSPECTO</div>
+        </div>
+
+        <div class="g-item" data-lightbox data-src="apron.png" data-caption="Celemek barista logo ESSPECTO">
+          <img alt="Celemek barista" src="apron.png"/>
+          <div class="g-cap">Celemek barista logo ESSPECTO</div>
+        </div>
+
+        <div class="g-item" data-lightbox data-src="tshirt.png" data-caption="Kaos logo ESSPECTO">
+          <img alt="Kaos logo ESSPECTO" src="tshirt.png"/>
+          <div class="g-cap">Kaos logo ESSPECTO</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" aria-hidden="true">
+      <div class="box">
+        <header>
+          <b data-cap>Preview</b>
+          <button type="button" data-close>Tutup</button>
+        </header>
+        <img alt="Preview merchandise"/>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div>© <span id="y"></span> ESSPECTO COFFEE</div>
+      <div>Merchandise page</div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
